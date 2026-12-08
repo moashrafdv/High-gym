@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>High Gym.هاى جيم</title>
+    <link rel="icon" href="imgs/High Gym1.jpg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" >
+</head>
+<body>
+  <a href="index.html" class="back-btn" aria-label="العودة للرئيسية">
+    <i class="fa-solid fa-arrow-right"></i>
+  </a>
+   <section class="hero">
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="vides/Al-Bagour Branch.mp4" type="video/mp4">
+    
+  </video>
+  <button onclick="playVideo()" id="vid">
+    <i class="fa-solid fa-volume-high" ></i>
+  </button>
+
+<script>
+function playVideo() {
+  const vid = document.querySelector('.hero-video');
+  vid.muted = false;
+  vid.play();
+}
+</script>
+
+
+  <div class="hero-content">
+    <h1>مرحبًا بكم في فرع الباجور</h1>
+    <a href="https://wa.me/201069517696" target="_blank" class="whatsapp-btn">
+      تواصل واتساب
+    </a>
+  </div>
+</section>
+
+</body>
+</html>
